@@ -1,0 +1,16 @@
+[
+    {
+        "id": "ui_dashboard_vtrack",
+        "type": "ui_tab",
+        "name": "Vehicle Telematics Control",
+        "icon": "dashboard",
+        "order": 1
+    },
+    {
+        "id": "mqtt_gps_in",
+        "type": "mqtt in",
+        "topic": "vehicle/telemetry",
+        "broker": "broker.hivemq.com",
+        "name": "Inbound Telemetry"
+    }
+]
